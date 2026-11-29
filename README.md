@@ -7,6 +7,19 @@
 ![PyTorch](https://img.shields.io/badge/PyTorch-2.x-orange.svg)
 ![Status](https://img.shields.io/badge/status-pilot%20experiment-yellow.svg)
 
+
+
+## 两条实验路线（paper-reproduction 分支）
+
+本仓库保留轻量实验与官方工程两条路线，避免用不完整的 Lite 实验覆盖原始实现：
+
+| 路线 | 位置 | 用途 |
+| --- | --- | --- |
+| Lite pilot | 当前仓库根目录 | AirVLN-16 第 42 分片上的轻量训练、滚动预测与指标验证 |
+| 官方工程 | `official/ANWM.code` | 通过 Git Submodule 固定引用 ANWM 官方仓库，保留原始模型、数据加载、训练、推理与评估实现 |
+
+**注意：** `official/ANWM.code` 是 Git 子模块，不是复制进本仓库的源码。克隆本分支时请使用 `--recurse-submodules`；已有克隆则执行 `git submodule update --init --recursive`。完整操作说明见 [REPRODUCTION.md](REPRODUCTION.md)。
+
 ![结果预览](results_airvln42/window_3.png)
 
 ## 目录
@@ -129,6 +142,6 @@ python run_airvln42.py --data D:\USTB\Code\data\airvln_16-000042.tar --out my_tr
 
 ## 许可证
 
-本项目以 **CC BY-NC 4.0**（署名—非商业性使用 4.0 国际）发布，详见 [LICENSE](LICENSE)。
+本仓库根目录下 Lite 实验代码及相关文件以 **CC BY-NC 4.0**（署名—非商业性使用 4.0 国际）发布，详见 [LICENSE](LICENSE)。\n\n注意：`official/ANWM.code` 是指向上游仓库的 Git 子模块，不属于本仓库根目录许可证覆盖的文件；请遵循上游作者对该仓库规定的使用与分发条件。
 
 这与代码来源保持一致：`cdit.py`、`layers.py`、`gaussian/` 衍生自 Meta DiT（CC BY-NC 4.0，禁止商业使用），因此整个仓库不提供商业使用授权。若需商用，请分别联系相应权利人。第三方组件（OpenAI 扩散代码、`diffusers`、`lpips` 等）仍遵循各自原始许可。
