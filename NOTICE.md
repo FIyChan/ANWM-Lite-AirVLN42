@@ -18,13 +18,13 @@
 
 | 对象 | 来源 | 说明 |
 | --- | --- | --- |
-| 方法（ANWM / Paper-Lite） | [EmbodiedCity/ANWM.code](https://github.com/EmbodiedCity/ANWM.code) | 参考其论文实现思路；该仓库目前**未附许可证**，本项目未复制其源码，仅按论文与公开描述复现。若你计划再分发，请自行确认上游条款 |
+| 方法（ANWM / Paper-Lite） | [EmbodiedCity/ANWM.code](https://github.com/EmbodiedCity/ANWM.code) | 参考其论文实现思路；该仓库根目录未见明确许可证。已有 cdit.py 主体与上游 model.py 基本一致（主要替换基础层导入），其 ANWM 扩展部分的再分发权限需向原作者确认；本仓库的许可证不能替代上游授权。新版仅复用仓库既有代码并新增本地数据及训练入口，不引入官方工程子模块 |
 | 数据集 AirVLN-16 | EmbodiedCity / ANWM 数据集 | 数据**不随本仓库分发**；使用者需自行从官方渠道获取并遵循其使用条款 |
 | 条件编码约定 | 原版 AirVLN 数据加载器 | 平移/航向的归一化系数与 min/max 沿用原版，用于与官方数值对齐 |
 
 ## 本仓库原创部分
 
-`run_airvln42.py`、`dataset.py`、`ffp.py`、`geometry.py`、`config.py`、`README.md` 及 `results_airvln42/` 中的权重与图表为本仓库作者所写 / 生成，同样以 CC BY-NC 4.0 发布。
+`anwm_run.py`、`airvln_data.py`、`run_airvln42.py`、`dataset.py`、`ffp.py`、`geometry.py`、`config.py`、`README.md` 及 `results_airvln42/` 中的权重与图表为本仓库作者所写 / 生成，同样以 CC BY-NC 4.0 发布。
 
 ## 联系方式
 
