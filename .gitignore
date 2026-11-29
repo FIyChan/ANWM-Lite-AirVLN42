@@ -1,0 +1,40 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---------- 虚拟环境 ----------
+.venv/
+venv/
+env/
+.env
+.conda/
+
+# ---------- 数据与训练输出 ----------
+# 原始归档较大且需自行从官方渠道获取，不入库
+data/
+*.tar
+*.tar.gz
+# run.py 的默认输出目录；results_airvln42/ 是随仓库发布的评估结果，不要忽略
+/results/
+/outputs/
+my_evaluation/
+my_training/
+checkpoints/
+*.tmp
+
+# ---------- 日志与缓存 ----------
+*.log
+wandb/
+
+# ---------- 系统 / 编辑器 ----------
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/

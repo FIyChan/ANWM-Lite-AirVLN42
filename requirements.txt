@@ -1,0 +1,12 @@
+# ANWM-Lite-AirVLN42 运行依赖
+# 安装: pip install -r requirements.txt
+# 已在 Python 3.10 + PyTorch 2.x (Windows, Conda) 下验证
+
+torch>=2.0
+numpy>=1.24
+Pillow>=9.0
+diffusers>=0.20
+tqdm>=4.65
+
+# 仅 run.py 的 "rank" 模式（LPIPS 候选排序）需要
+lpips>=0.1.4
